@@ -128,6 +128,14 @@
   ],
   "COL": [
    {
+    "player": "Logan O'Connor",
+    "pos": "RW",
+    "status": "out",
+    "return": "2026-12-27",
+    "games_out": 5,
+    "impact": 0.012
+   },
+   {
     "player": "Nathan MacKinnon",
     "pos": "C",
     "status": "injured reserve",
@@ -190,18 +198,18 @@
    {
     "player": "John Gibson",
     "pos": "G",
-    "status": "out",
+    "status": "day-to-day",
     "return": "2026-12-17",
-    "games_out": 1,
-    "impact": 0.07
+    "games_out": 3,
+    "impact": 0.035
    },
    {
     "player": "Michael Rasmussen",
     "pos": "C",
-    "status": "out",
+    "status": "day-to-day",
     "return": "2026-12-17",
-    "games_out": 1,
-    "impact": 0.012
+    "games_out": 3,
+    "impact": 0.006
    },
    {
     "player": "Mason Appleton",
@@ -266,10 +274,10 @@
    {
     "player": "Matthew Tkachuk",
     "pos": "LW",
-    "status": "out",
+    "status": "day-to-day",
     "return": "2026-12-19",
-    "games_out": 1,
-    "impact": 0.05
+    "games_out": 3,
+    "impact": 0.025
    }
   ],
   "MIN": [
@@ -456,6 +464,22 @@
   ],
   "PIT": [
    {
+    "player": "Owen Pickering",
+    "pos": "D",
+    "status": "out",
+    "return": "2027-09-15",
+    "games_out": 50,
+    "impact": 0.025
+   },
+   {
+    "player": "Egor Chinakhov",
+    "pos": "RW",
+    "status": "injured reserve",
+    "return": "2026-12-29",
+    "games_out": 6,
+    "impact": 0.012
+   },
+   {
     "player": "Trevor van Riemsdyk",
     "pos": "D",
     "status": "injured reserve",
@@ -466,14 +490,6 @@
    {
     "player": "Elmer Soderblom",
     "pos": "LW",
-    "status": "injured reserve",
-    "return": "2026-12-18",
-    "games_out": 1,
-    "impact": 0.012
-   },
-   {
-    "player": "Egor Chinakhov",
-    "pos": "RW",
     "status": "injured reserve",
     "return": "2026-12-18",
     "games_out": 1,
@@ -520,10 +536,10 @@
    {
     "player": "Robert Thomas",
     "pos": "C",
-    "status": "out",
+    "status": "day-to-day",
     "return": "2026-12-17",
-    "games_out": 1,
-    "impact": 0.05
+    "games_out": 3,
+    "impact": 0.025
    },
    {
     "player": "Tyler Tucker",
@@ -544,20 +560,20 @@
   ],
   "TBL": [
    {
+    "player": "Nikita Kucherov",
+    "pos": "RW",
+    "status": "day-to-day",
+    "return": "2026-12-17",
+    "games_out": 3,
+    "impact": 0.025
+   },
+   {
     "player": "Andrei Vasilevskiy",
     "pos": "G",
     "status": "day-to-day",
     "return": "2026-12-17",
     "games_out": 3,
     "impact": 0.035
-   },
-   {
-    "player": "Nikita Kucherov",
-    "pos": "RW",
-    "status": "out",
-    "return": "2026-12-17",
-    "games_out": 1,
-    "impact": 0.05
    },
    {
     "player": "Emil Lilleberg",
@@ -760,7 +776,7 @@
    "row": 26,
    "gf": 138,
    "ga": 69,
-   "proj": 130.6,
+   "proj": 130.9,
    "pace": 140.0,
    "p_over": 0.999,
    "src": "sim",
@@ -776,9 +792,9 @@
    "row": 23,
    "gf": 126,
    "ga": 92,
-   "proj": 115.6,
+   "proj": 116.1,
    "pace": 121.3,
-   "p_over": 0.972,
+   "p_over": 0.973,
    "src": "sim",
    "form": "xg"
   },
@@ -792,9 +808,9 @@
    "row": 22,
    "gf": 130,
    "ga": 100,
-   "proj": 113.8,
+   "proj": 113.9,
    "pace": 121.3,
-   "p_over": 0.903,
+   "p_over": 0.907,
    "src": "sim",
    "form": "xg"
   },
@@ -808,9 +824,9 @@
    "row": 23,
    "gf": 141,
    "ga": 97,
-   "proj": 115.6,
+   "proj": 115.3,
    "pace": 123.5,
-   "p_over": 0.995,
+   "p_over": 0.994,
    "src": "sim",
    "form": "xg"
   },
@@ -826,7 +842,7 @@
    "ga": 97,
    "proj": 108.7,
    "pace": 114.3,
-   "p_over": 0.979,
+   "p_over": 0.98,
    "src": "sim",
    "form": "xg"
   },
@@ -840,9 +856,9 @@
    "row": 17,
    "gf": 119,
    "ga": 103,
-   "proj": 108.2,
+   "proj": 108.3,
    "pace": 111.2,
-   "p_over": 0.742,
+   "p_over": 0.746,
    "src": "sim",
    "form": "xg"
   },
@@ -856,9 +872,9 @@
    "row": 19,
    "gf": 115,
    "ga": 101,
-   "proj": 105.8,
+   "proj": 105.5,
    "pace": 108.0,
-   "p_over": 0.411,
+   "p_over": 0.395,
    "src": "sim",
    "form": "xg"
   },
@@ -872,25 +888,25 @@
    "row": 18,
    "gf": 126,
    "ga": 91,
-   "proj": 112.6,
+   "proj": 112.4,
    "pace": 112.0,
-   "p_over": 0.764,
+   "p_over": 0.751,
    "src": "sim",
    "form": "xg"
   },
   "DAL": {
-   "gp": 31,
+   "gp": 32,
    "pts": 42,
    "w": 20,
-   "l": 9,
+   "l": 10,
    "otl": 2,
    "rw": 14,
    "row": 18,
-   "gf": 99,
-   "ga": 80,
-   "proj": 106.2,
-   "pace": 113.8,
-   "p_over": 0.775,
+   "gf": 100,
+   "ga": 83,
+   "proj": 105.7,
+   "pace": 110.2,
+   "p_over": 0.754,
    "src": "sim",
    "form": "xg"
   },
@@ -904,9 +920,9 @@
    "row": 17,
    "gf": 120,
    "ga": 122,
-   "proj": 97.8,
+   "proj": 98.0,
    "pace": 98.0,
-   "p_over": 0.574,
+   "p_over": 0.587,
    "src": "sim",
    "form": "xg"
   },
@@ -920,9 +936,9 @@
    "row": 15,
    "gf": 110,
    "ga": 105,
-   "proj": 98.0,
+   "proj": 97.5,
    "pace": 101.3,
-   "p_over": 0.952,
+   "p_over": 0.946,
    "src": "sim",
    "form": "xg"
   },
@@ -936,9 +952,9 @@
    "row": 18,
    "gf": 104,
    "ga": 101,
-   "proj": 102.1,
+   "proj": 101.4,
    "pace": 101.8,
-   "p_over": 0.43,
+   "p_over": 0.389,
    "src": "sim",
    "form": "xg"
   },
@@ -952,9 +968,9 @@
    "row": 15,
    "gf": 101,
    "ga": 104,
-   "proj": 97.2,
+   "proj": 97.1,
    "pace": 96.0,
-   "p_over": 0.38,
+   "p_over": 0.379,
    "src": "sim",
    "form": "xg"
   },
@@ -986,7 +1002,7 @@
    "ga": 114,
    "proj": 91.1,
    "pace": 91.0,
-   "p_over": 0.78,
+   "p_over": 0.777,
    "src": "sim",
    "form": "xg"
   },
@@ -1000,9 +1016,9 @@
    "row": 18,
    "gf": 97,
    "ga": 104,
-   "proj": 88.7,
+   "proj": 89.2,
    "pace": 93.9,
-   "p_over": 0.513,
+   "p_over": 0.537,
    "src": "sim",
    "form": "xg"
   },
@@ -1018,7 +1034,7 @@
    "ga": 116,
    "proj": 90.3,
    "pace": 91.2,
-   "p_over": 0.746,
+   "p_over": 0.742,
    "src": "sim",
    "form": "xg"
   },
@@ -1032,9 +1048,9 @@
    "row": 13,
    "gf": 95,
    "ga": 94,
-   "proj": 89.3,
+   "proj": 89.0,
    "pace": 94.2,
-   "p_over": 0.592,
+   "p_over": 0.58,
    "src": "sim",
    "form": "xg"
   },
@@ -1048,9 +1064,25 @@
    "row": 16,
    "gf": 108,
    "ga": 113,
-   "proj": 91.8,
+   "proj": 92.4,
    "pace": 91.4,
-   "p_over": 0.315,
+   "p_over": 0.333,
+   "src": "sim",
+   "form": "xg"
+  },
+  "WSH": {
+   "gp": 31,
+   "pts": 36,
+   "w": 18,
+   "l": 13,
+   "otl": 0,
+   "rw": 16,
+   "row": 18,
+   "gf": 115,
+   "ga": 103,
+   "proj": 101.1,
+   "pace": 97.5,
+   "p_over": 0.532,
    "src": "sim",
    "form": "xg"
   },
@@ -1064,9 +1096,9 @@
    "row": 16,
    "gf": 129,
    "ga": 132,
-   "proj": 88.4,
+   "proj": 88.3,
    "pace": 84.0,
-   "p_over": 0.169,
+   "p_over": 0.168,
    "src": "sim",
    "form": "xg"
   },
@@ -1080,25 +1112,9 @@
    "row": 13,
    "gf": 106,
    "ga": 142,
-   "proj": 83.4,
+   "proj": 83.3,
    "pace": 79.5,
-   "p_over": 0.062,
-   "src": "sim",
-   "form": "xg"
-  },
-  "WSH": {
-   "gp": 30,
-   "pts": 34,
-   "w": 17,
-   "l": 13,
-   "otl": 0,
-   "rw": 15,
-   "row": 17,
-   "gf": 112,
-   "ga": 102,
-   "proj": 98.5,
-   "pace": 95.2,
-   "p_over": 0.403,
+   "p_over": 0.061,
    "src": "sim",
    "form": "xg"
   },
@@ -1112,9 +1128,9 @@
    "row": 13,
    "gf": 109,
    "ga": 114,
-   "proj": 81.7,
+   "proj": 82.3,
    "pace": 89.2,
-   "p_over": 0.554,
+   "p_over": 0.596,
    "src": "sim",
    "form": "xg"
   },
@@ -1128,9 +1144,9 @@
    "row": 14,
    "gf": 88,
    "ga": 125,
-   "proj": 74.0,
+   "proj": 74.2,
    "pace": 74.4,
-   "p_over": 0.318,
+   "p_over": 0.323,
    "src": "sim",
    "form": "xg"
   },
@@ -1144,9 +1160,9 @@
    "row": 11,
    "gf": 105,
    "ga": 116,
-   "proj": 80.8,
+   "proj": 80.1,
    "pace": 74.1,
-   "p_over": 0.101,
+   "p_over": 0.083,
    "src": "sim",
    "form": "xg"
   },
@@ -1160,9 +1176,9 @@
    "row": 12,
    "gf": 103,
    "ga": 117,
-   "proj": 77.3,
+   "proj": 76.9,
    "pace": 72.0,
-   "p_over": 0.006,
+   "p_over": 0.005,
    "src": "sim",
    "form": "xg"
   },
@@ -1178,7 +1194,7 @@
    "ga": 114,
    "proj": 80.9,
    "pace": 72.0,
-   "p_over": 0.06,
+   "p_over": 0.058,
    "src": "sim",
    "form": "xg"
   },
@@ -1192,9 +1208,9 @@
    "row": 11,
    "gf": 83,
    "ga": 103,
-   "proj": 83.2,
+   "proj": 82.6,
    "pace": 76.1,
-   "p_over": 0.11,
+   "p_over": 0.102,
    "src": "sim",
    "form": "xg"
   },
@@ -1208,9 +1224,9 @@
    "row": 11,
    "gf": 91,
    "ga": 101,
-   "proj": 86.3,
+   "proj": 85.9,
    "pace": 75.9,
-   "p_over": 0.12,
+   "p_over": 0.113,
    "src": "sim",
    "form": "xg"
   },
@@ -1224,9 +1240,9 @@
    "row": 9,
    "gf": 85,
    "ga": 105,
-   "proj": 75.1,
+   "proj": 75.8,
    "pace": 68.7,
-   "p_over": 0.053,
+   "p_over": 0.067,
    "src": "sim",
    "form": "xg"
   },
@@ -1242,7 +1258,7 @@
    "ga": 132,
    "proj": 66.1,
    "pace": 64.2,
-   "p_over": 0.035,
+   "p_over": 0.036,
    "src": "sim",
    "form": "xg"
   },
@@ -1256,9 +1272,9 @@
    "row": 6,
    "gf": 94,
    "ga": 158,
-   "proj": 51.2,
+   "proj": 51.3,
    "pace": 37.3,
-   "p_over": 0.0,
+   "p_over": 0.001,
    "src": "sim",
    "form": "xg"
   }

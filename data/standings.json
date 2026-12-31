@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "method": "model",
  "sims": 10000,
  "xg": true,
@@ -18,7 +18,7 @@
     "pos": "RW",
     "status": "injured reserve",
     "return": "2027-01-03",
-    "games_out": 2,
+    "games_out": 1,
     "impact": 0.012
    },
    {
@@ -26,7 +26,7 @@
     "pos": "LW",
     "status": "injured reserve",
     "return": "2027-01-05",
-    "games_out": 3,
+    "games_out": 2,
     "impact": 0.012
    },
    {
@@ -43,16 +43,16 @@
     "player": "Will Borgen",
     "pos": "D",
     "status": "injured reserve",
-    "return": "2027-01-02",
-    "games_out": 1,
+    "return": "2027-01-05",
+    "games_out": 2,
     "impact": 0.012
    },
    {
     "player": "Hampus Lindholm",
     "pos": "D",
     "status": "injured reserve",
-    "return": "2027-01-01",
-    "games_out": 1,
+    "return": "2027-01-05",
+    "games_out": 2,
     "impact": 0.012
    },
    {
@@ -60,7 +60,7 @@
     "pos": "D",
     "status": "injured reserve",
     "return": "2027-02-13",
-    "games_out": 20,
+    "games_out": 19,
     "impact": 0.012
    },
    {
@@ -74,20 +74,20 @@
   ],
   "BUF": [
    {
+    "player": "Jack Quinn",
+    "pos": "RW",
+    "status": "day-to-day",
+    "return": "2027-01-02",
+    "games_out": 3,
+    "impact": 0.015
+   },
+   {
     "player": "Josh Norris",
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-01-28",
-    "games_out": 13,
+    "games_out": 12,
     "impact": 0.012
-   },
-   {
-    "player": "Jack Quinn",
-    "pos": "RW",
-    "status": "out",
-    "return": "2027-01-02",
-    "games_out": 1,
-    "impact": 0.03
    },
    {
     "player": "Mattias Samuelsson",
@@ -104,6 +104,14 @@
     "return": "2027-01-02",
     "games_out": 1,
     "impact": 0.03
+   },
+   {
+    "player": "Matt Grzelcyk",
+    "pos": "D",
+    "status": "injured reserve",
+    "return": "2027-01-16",
+    "games_out": 7,
+    "impact": 0.012
    }
   ],
   "CGY": [
@@ -138,7 +146,7 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-03-23",
-    "games_out": 37,
+    "games_out": 36,
     "impact": 0.05
    }
   ],
@@ -166,18 +174,18 @@
     "pos": "LW",
     "status": "out",
     "return": "2027-01-07",
-    "games_out": 4,
+    "games_out": 3,
     "impact": 0.012
    }
   ],
   "DAL": [
    {
-    "player": "Casey DeSmith",
-    "pos": "G",
+    "player": "Arttu Hyry",
+    "pos": "RW",
     "status": "day-to-day",
     "return": "2026-12-31",
     "games_out": 3,
-    "impact": 0.005
+    "impact": 0.006
    },
    {
     "player": "Jason Robertson",
@@ -188,19 +196,11 @@
     "impact": 0.05
    },
    {
-    "player": "Tyler Seguin",
-    "pos": "C",
-    "status": "injured reserve",
-    "return": "2027-01-06",
-    "games_out": 3,
-    "impact": 0.03
-   },
-   {
     "player": "Mikko Rantanen",
     "pos": "RW",
     "status": "injured reserve",
     "return": "2027-02-08",
-    "games_out": 18,
+    "games_out": 17,
     "impact": 0.05
    },
    {
@@ -208,7 +208,7 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-02-08",
-    "games_out": 18,
+    "games_out": 17,
     "impact": 0.012
    },
    {
@@ -216,7 +216,7 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-01-12",
-    "games_out": 6,
+    "games_out": 5,
     "impact": 0.025
    }
   ],
@@ -225,15 +225,15 @@
     "player": "Viktor Arvidsson",
     "pos": "LW",
     "status": "injured reserve",
-    "return": "2026-12-31",
-    "games_out": 1,
+    "return": "2027-01-04",
+    "games_out": 2,
     "impact": 0.05
    },
    {
     "player": "Sam Montembeault",
     "pos": "G",
     "status": "injured reserve",
-    "return": "2026-12-31",
+    "return": "2027-01-02",
     "games_out": 1,
     "impact": 0.04
    },
@@ -242,7 +242,7 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-01-07",
-    "games_out": 4,
+    "games_out": 3,
     "impact": 0.012
    }
   ],
@@ -252,7 +252,7 @@
     "pos": "D",
     "status": "injured reserve",
     "return": "2027-01-05",
-    "games_out": 3,
+    "games_out": 2,
     "impact": 0.012
    },
    {
@@ -268,7 +268,7 @@
     "pos": "G",
     "status": "injured reserve",
     "return": "2027-01-30",
-    "games_out": 14,
+    "games_out": 13,
     "impact": 0.04
    },
    {
@@ -284,11 +284,29 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-01-17",
-    "games_out": 8,
+    "games_out": 7,
     "impact": 0.012
    }
   ],
+  "FLA": [
+   {
+    "player": "Jonah Gadjovich",
+    "pos": "LW",
+    "status": "injured reserve",
+    "return": "2027-01-24",
+    "games_out": 11,
+    "impact": 0.025
+   }
+  ],
   "LAK": [
+   {
+    "player": "Quinton Byfield",
+    "pos": "RW",
+    "status": "day-to-day",
+    "return": "2027-01-02",
+    "games_out": 3,
+    "impact": 0.015
+   },
    {
     "player": "Mikey Anderson",
     "pos": "D",
@@ -312,7 +330,7 @@
     "pos": "D",
     "status": "injured reserve",
     "return": "2027-01-07",
-    "games_out": 4,
+    "games_out": 3,
     "impact": 0.012
    },
    {
@@ -320,7 +338,7 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-02-20",
-    "games_out": 23,
+    "games_out": 22,
     "impact": 0.012
    }
   ],
@@ -330,7 +348,7 @@
     "pos": "RW",
     "status": "injured reserve",
     "return": "2027-01-30",
-    "games_out": 14,
+    "games_out": 13,
     "impact": 0.012
    },
    {
@@ -338,7 +356,7 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-02-13",
-    "games_out": 20,
+    "games_out": 19,
     "impact": 0.05
    },
    {
@@ -346,14 +364,14 @@
     "pos": "LW",
     "status": "out",
     "return": "2027-02-13",
-    "games_out": 20,
+    "games_out": 19,
     "impact": 0.03
    },
    {
     "player": "Kaiden Guhle",
     "pos": "D",
     "status": "injured reserve",
-    "return": "2026-12-31",
+    "return": "2027-01-02",
     "games_out": 1,
     "impact": 0.012
    }
@@ -372,7 +390,7 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-01-07",
-    "games_out": 4,
+    "games_out": 3,
     "impact": 0.03
    }
   ],
@@ -382,7 +400,7 @@
     "pos": "D",
     "status": "injured reserve",
     "return": "2027-01-07",
-    "games_out": 4,
+    "games_out": 3,
     "impact": 0.012
    },
    {
@@ -398,11 +416,27 @@
     "pos": "D",
     "status": "injured reserve",
     "return": "2027-01-30",
-    "games_out": 14,
+    "games_out": 13,
     "impact": 0.012
    }
   ],
   "NYI": [
+   {
+    "player": "Ryan Pulock",
+    "pos": "D",
+    "status": "injured reserve",
+    "return": "2027-01-13",
+    "games_out": 6,
+    "impact": 0.012
+   },
+   {
+    "player": "Ben Hutton",
+    "pos": "D",
+    "status": "injured reserve",
+    "return": "2027-01-07",
+    "games_out": 3,
+    "impact": 0.012
+   },
    {
     "player": "Victor Eklund",
     "pos": "RW",
@@ -410,22 +444,6 @@
     "return": "2027-01-02",
     "games_out": 3,
     "impact": 0.015
-   },
-   {
-    "player": "Ben Hutton",
-    "pos": "D",
-    "status": "day-to-day",
-    "return": "2027-01-02",
-    "games_out": 3,
-    "impact": 0.006
-   },
-   {
-    "player": "Ryan Pulock",
-    "pos": "D",
-    "status": "day-to-day",
-    "return": "2027-01-02",
-    "games_out": 3,
-    "impact": 0.006
    },
    {
     "player": "Bo Horvat",
@@ -456,7 +474,15 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-09-15",
-    "games_out": 45,
+    "games_out": 44,
+    "impact": 0.012
+   },
+   {
+    "player": "Alexander Romanov",
+    "pos": "D",
+    "status": "injured reserve",
+    "return": "2027-04-08",
+    "games_out": 43,
     "impact": 0.012
    }
   ],
@@ -466,7 +492,15 @@
     "pos": "RW",
     "status": "injured reserve",
     "return": "2027-04-06",
-    "games_out": 43,
+    "games_out": 42,
+    "impact": 0.012
+   },
+   {
+    "player": "Oliver Bjorkstrand",
+    "pos": "RW",
+    "status": "injured reserve",
+    "return": "2027-01-30",
+    "games_out": 13,
     "impact": 0.012
    },
    {
@@ -474,15 +508,31 @@
     "pos": "D",
     "status": "injured reserve",
     "return": "2027-01-30",
-    "games_out": 14,
+    "games_out": 13,
     "impact": 0.012
+   },
+   {
+    "player": "Joe Veleno",
+    "pos": "C",
+    "status": "injured reserve",
+    "return": "2027-01-03",
+    "games_out": 1,
+    "impact": 0.025
+   },
+   {
+    "player": "Igor Shesterkin",
+    "pos": "G",
+    "status": "injured reserve",
+    "return": "2027-09-15",
+    "games_out": 44,
+    "impact": 0.01
    },
    {
     "player": "Aidan Thompson",
     "pos": "C",
     "status": "injured reserve",
-    "return": "2026-12-31",
-    "games_out": 1,
+    "return": "2027-01-17",
+    "games_out": 7,
     "impact": 0.025
    }
   ],
@@ -492,7 +542,7 @@
     "pos": "LW",
     "status": "injured reserve",
     "return": "2027-01-12",
-    "games_out": 6,
+    "games_out": 5,
     "impact": 0.012
    },
    {
@@ -510,32 +560,32 @@
     "pos": "RW",
     "status": "injured reserve",
     "return": "2027-01-07",
-    "games_out": 4,
+    "games_out": 3,
     "impact": 0.03
+   },
+   {
+    "player": "Nikita Grebenkin",
+    "pos": "RW",
+    "status": "injured reserve",
+    "return": "2027-02-13",
+    "games_out": 19,
+    "impact": 0.025
    }
   ],
   "PIT": [
    {
-    "player": "Samuel Girard",
-    "pos": "D",
-    "status": "injured reserve",
-    "return": "2026-12-31",
-    "games_out": 1,
-    "impact": 0.012
-   },
-   {
     "player": "Rickard Rakell",
     "pos": "RW",
     "status": "injured reserve",
-    "return": "2026-12-31",
-    "games_out": 1,
+    "return": "2027-01-09",
+    "games_out": 4,
     "impact": 0.03
    },
    {
     "player": "Blake Lizotte",
     "pos": "C",
     "status": "injured reserve",
-    "return": "2026-12-31",
+    "return": "2027-01-01",
     "games_out": 1,
     "impact": 0.012
    },
@@ -551,9 +601,17 @@
     "player": "Egor Chinakhov",
     "pos": "RW",
     "status": "injured reserve",
-    "return": "2026-12-31",
+    "return": "2027-01-03",
     "games_out": 1,
     "impact": 0.012
+   },
+   {
+    "player": "Ryan Graves",
+    "pos": "D",
+    "status": "injured reserve",
+    "return": "2027-01-31",
+    "games_out": 14,
+    "impact": 0.025
    }
   ],
   "SJS": [
@@ -596,8 +654,8 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-05-01",
-    "games_out": 47,
-    "impact": 0.03
+    "games_out": 46,
+    "impact": 0.05
    }
   ],
   "STL": [
@@ -608,39 +666,31 @@
     "return": "2027-01-02",
     "games_out": 1,
     "impact": 0.012
+   },
+   {
+    "player": "Torey Krug",
+    "pos": "D",
+    "status": "injured reserve",
+    "return": "2027-07-01",
+    "games_out": 43,
+    "impact": 0.025
    }
   ],
   "TBL": [
    {
-    "player": "Jake Guentzel",
-    "pos": "C",
-    "status": "day-to-day",
-    "return": "2026-12-31",
-    "games_out": 3,
-    "impact": 0.025
-   },
-   {
     "player": "Brandon Hagel",
     "pos": "LW",
-    "status": "day-to-day",
-    "return": "2026-12-31",
-    "games_out": 3,
-    "impact": 0.025
-   },
-   {
-    "player": "Charle-Edouard D'Astous",
-    "pos": "D",
-    "status": "day-to-day",
-    "return": "2026-12-31",
-    "games_out": 3,
-    "impact": 0.015
+    "status": "out",
+    "return": "2027-01-02",
+    "games_out": 1,
+    "impact": 0.05
    },
    {
     "player": "Nikita Kucherov",
     "pos": "RW",
     "status": "out",
     "return": "2027-01-30",
-    "games_out": 14,
+    "games_out": 13,
     "impact": 0.05
    },
    {
@@ -648,7 +698,7 @@
     "pos": "RW",
     "status": "injured reserve",
     "return": "2027-01-14",
-    "games_out": 7,
+    "games_out": 6,
     "impact": 0.012
    },
    {
@@ -664,7 +714,7 @@
     "pos": "D",
     "status": "injured reserve",
     "return": "2027-01-26",
-    "games_out": 12,
+    "games_out": 11,
     "impact": 0.012
    },
    {
@@ -680,11 +730,27 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-03-30",
-    "games_out": 40,
+    "games_out": 39,
     "impact": 0.012
    }
   ],
   "TOR": [
+   {
+    "player": "Nick Paul",
+    "pos": "LW",
+    "status": "day-to-day",
+    "return": "2027-01-02",
+    "games_out": 3,
+    "impact": 0.006
+   },
+   {
+    "player": "Miles Wood",
+    "pos": "LW",
+    "status": "injured reserve",
+    "return": "2027-01-30",
+    "games_out": 13,
+    "impact": 0.025
+   },
    {
     "player": "Marshall Rifai",
     "pos": "D",
@@ -692,6 +758,14 @@
     "return": "2027-01-02",
     "games_out": 1,
     "impact": 0.012
+   },
+   {
+    "player": "Max Domi",
+    "pos": "C",
+    "status": "injured reserve",
+    "return": "2027-09-15",
+    "games_out": 42,
+    "impact": 0.025
    },
    {
     "player": "Elvis Merzlikins",
@@ -716,7 +790,7 @@
     "pos": "LW",
     "status": "injured reserve",
     "return": "2027-03-21",
-    "games_out": 36,
+    "games_out": 35,
     "impact": 0.012
    },
    {
@@ -733,9 +807,17 @@
     "player": "Arshdeep Bains",
     "pos": "LW",
     "status": "day-to-day",
-    "return": "2026-12-30",
+    "return": "2027-01-02",
     "games_out": 3,
     "impact": 0.006
+   },
+   {
+    "player": "Elias N. Pettersson",
+    "pos": "D",
+    "status": "day-to-day",
+    "return": "2027-01-02",
+    "games_out": 3,
+    "impact": 0.0125
    },
    {
     "player": "Cole Reinhardt",
@@ -774,7 +856,7 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-01-30",
-    "games_out": 14,
+    "games_out": 13,
     "impact": 0.03
    },
    {
@@ -790,8 +872,16 @@
     "pos": "LW",
     "status": "injured reserve",
     "return": "2027-01-30",
-    "games_out": 14,
+    "games_out": 13,
     "impact": 0.025
+   },
+   {
+    "player": "Thatcher Demko",
+    "pos": "G",
+    "status": "injured reserve",
+    "return": "2027-01-09",
+    "games_out": 4,
+    "impact": 0.04
    }
   ],
   "VGK": [
@@ -816,7 +906,7 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-01-07",
-    "games_out": 4,
+    "games_out": 3,
     "impact": 0.03
    }
   ],
@@ -826,7 +916,7 @@
     "pos": "C",
     "status": "injured reserve",
     "return": "2027-01-12",
-    "games_out": 6,
+    "games_out": 5,
     "impact": 0.03
    }
   ],
@@ -835,9 +925,17 @@
     "player": "Gabriel Vilardi",
     "pos": "C",
     "status": "injured reserve",
-    "return": "2026-12-31",
-    "games_out": 1,
+    "return": "2027-01-04",
+    "games_out": 2,
     "impact": 0.03
+   },
+   {
+    "player": "Nick Bjugstad",
+    "pos": "C",
+    "status": "injured reserve",
+    "return": "2027-03-11",
+    "games_out": 31,
+    "impact": 0.025
    }
   ]
  },
@@ -852,25 +950,25 @@
    "row": 30,
    "gf": 164,
    "ga": 85,
-   "proj": 129.8,
+   "proj": 130.1,
    "pace": 135.7,
-   "p_over": 0.999,
+   "p_over": 1.0,
    "src": "sim",
    "form": "xg"
   },
   "EDM": {
-   "gp": 41,
-   "pts": 60,
-   "w": 28,
+   "gp": 42,
+   "pts": 62,
+   "w": 29,
    "l": 9,
    "otl": 4,
-   "rw": 20,
-   "row": 26,
-   "gf": 147,
-   "ga": 112,
-   "proj": 116.5,
-   "pace": 122.9,
-   "p_over": 0.969,
+   "rw": 21,
+   "row": 27,
+   "gf": 151,
+   "ga": 113,
+   "proj": 117.6,
+   "pace": 124.0,
+   "p_over": 0.976,
    "src": "sim",
    "form": "xg"
   },
@@ -884,9 +982,9 @@
    "row": 25,
    "gf": 141,
    "ga": 113,
-   "proj": 113.4,
+   "proj": 113.6,
    "pace": 116.8,
-   "p_over": 0.951,
+   "p_over": 0.953,
    "src": "sim",
    "form": "xg"
   },
@@ -900,9 +998,9 @@
    "row": 25,
    "gf": 156,
    "ga": 120,
-   "proj": 107.1,
+   "proj": 107.3,
    "pace": 110.6,
-   "p_over": 0.945,
+   "p_over": 0.948,
    "src": "sim",
    "form": "xg"
   },
@@ -916,9 +1014,25 @@
    "row": 22,
    "gf": 128,
    "ga": 108,
-   "proj": 107.0,
+   "proj": 107.2,
    "pace": 111.3,
    "p_over": 0.97,
+   "src": "sim",
+   "form": "xg"
+  },
+  "FLA": {
+   "gp": 40,
+   "pts": 53,
+   "w": 24,
+   "l": 11,
+   "otl": 5,
+   "rw": 19,
+   "row": 22,
+   "gf": 135,
+   "ga": 115,
+   "proj": 108.9,
+   "pace": 111.3,
+   "p_over": 0.58,
    "src": "sim",
    "form": "xg"
   },
@@ -932,9 +1046,9 @@
    "row": 19,
    "gf": 140,
    "ga": 124,
-   "proj": 107.4,
+   "proj": 107.5,
    "pace": 108.6,
-   "p_over": 0.726,
+   "p_over": 0.728,
    "src": "sim",
    "form": "xg"
   },
@@ -950,23 +1064,7 @@
    "ga": 109,
    "proj": 111.2,
    "pace": 112.7,
-   "p_over": 0.713,
-   "src": "sim",
-   "form": "xg"
-  },
-  "FLA": {
-   "gp": 39,
-   "pts": 51,
-   "w": 23,
-   "l": 11,
-   "otl": 5,
-   "rw": 19,
-   "row": 22,
-   "gf": 131,
-   "ga": 112,
-   "proj": 108.1,
-   "pace": 109.8,
-   "p_over": 0.539,
+   "p_over": 0.712,
    "src": "sim",
    "form": "xg"
   },
@@ -980,9 +1078,9 @@
    "row": 18,
    "gf": 130,
    "ga": 119,
-   "proj": 102.8,
+   "proj": 103.2,
    "pace": 107.1,
-   "p_over": 0.994,
+   "p_over": 0.995,
    "src": "sim",
    "form": "xg"
   },
@@ -996,9 +1094,9 @@
    "row": 18,
    "gf": 120,
    "ga": 123,
-   "proj": 97.1,
+   "proj": 97.4,
    "pace": 98.3,
-   "p_over": 0.362,
+   "p_over": 0.375,
    "src": "sim",
    "form": "xg"
   },
@@ -1012,9 +1110,9 @@
    "row": 20,
    "gf": 117,
    "ga": 105,
-   "proj": 101.6,
+   "proj": 101.8,
    "pace": 103.9,
-   "p_over": 0.562,
+   "p_over": 0.569,
    "src": "sim",
    "form": "xg"
   },
@@ -1028,9 +1126,9 @@
    "row": 19,
    "gf": 129,
    "ga": 136,
-   "proj": 97.2,
+   "proj": 97.3,
    "pace": 96.3,
-   "p_over": 0.539,
+   "p_over": 0.549,
    "src": "sim",
    "form": "xg"
   },
@@ -1044,9 +1142,25 @@
    "row": 20,
    "gf": 122,
    "ga": 126,
-   "proj": 96.1,
+   "proj": 97.0,
    "pace": 96.6,
-   "p_over": 0.14,
+   "p_over": 0.166,
+   "src": "sim",
+   "form": "xg"
+  },
+  "BUF": {
+   "gp": 40,
+   "pts": 46,
+   "w": 20,
+   "l": 14,
+   "otl": 6,
+   "rw": 14,
+   "row": 20,
+   "gf": 131,
+   "ga": 132,
+   "proj": 96.5,
+   "pace": 96.6,
+   "p_over": 0.556,
    "src": "sim",
    "form": "xg"
   },
@@ -1060,41 +1174,9 @@
    "row": 18,
    "gf": 137,
    "ga": 136,
-   "proj": 93.3,
+   "proj": 92.6,
    "pace": 94.2,
-   "p_over": 0.878,
-   "src": "sim",
-   "form": "xg"
-  },
-  "BUF": {
-   "gp": 39,
-   "pts": 45,
-   "w": 20,
-   "l": 14,
-   "otl": 5,
-   "rw": 14,
-   "row": 20,
-   "gf": 128,
-   "ga": 128,
-   "proj": 96.4,
-   "pace": 96.9,
-   "p_over": 0.555,
-   "src": "sim",
-   "form": "xg"
-  },
-  "NYI": {
-   "gp": 39,
-   "pts": 45,
-   "w": 19,
-   "l": 13,
-   "otl": 7,
-   "rw": 13,
-   "row": 17,
-   "gf": 114,
-   "ga": 112,
-   "proj": 90.4,
-   "pace": 96.9,
-   "p_over": 0.659,
+   "p_over": 0.852,
    "src": "sim",
    "form": "xg"
   },
@@ -1108,9 +1190,25 @@
    "row": 21,
    "gf": 115,
    "ga": 125,
-   "proj": 91.1,
+   "proj": 90.4,
    "pace": 94.5,
-   "p_over": 0.645,
+   "p_over": 0.611,
+   "src": "sim",
+   "form": "xg"
+  },
+  "NYI": {
+   "gp": 40,
+   "pts": 45,
+   "w": 19,
+   "l": 14,
+   "otl": 7,
+   "rw": 13,
+   "row": 17,
+   "gf": 116,
+   "ga": 116,
+   "proj": 89.2,
+   "pace": 94.5,
+   "p_over": 0.6,
    "src": "sim",
    "form": "xg"
   },
@@ -1124,9 +1222,9 @@
    "row": 17,
    "gf": 124,
    "ga": 130,
-   "proj": 92.1,
+   "proj": 91.5,
    "pace": 92.2,
-   "p_over": 0.836,
+   "p_over": 0.818,
    "src": "sim",
    "form": "xg"
   },
@@ -1140,41 +1238,41 @@
    "row": 16,
    "gf": 127,
    "ga": 156,
-   "proj": 88.3,
+   "proj": 88.4,
    "pace": 87.9,
-   "p_over": 0.172,
-   "src": "sim",
-   "form": "xg"
-  },
-  "BOS": {
-   "gp": 39,
-   "pts": 43,
-   "w": 21,
-   "l": 17,
-   "otl": 1,
-   "rw": 16,
-   "row": 20,
-   "gf": 132,
-   "ga": 122,
-   "proj": 88.7,
-   "pace": 92.6,
-   "p_over": 0.559,
+   "p_over": 0.175,
    "src": "sim",
    "form": "xg"
   },
   "WSH": {
-   "gp": 36,
-   "pts": 42,
-   "w": 21,
+   "gp": 37,
+   "pts": 44,
+   "w": 22,
    "l": 15,
    "otl": 0,
-   "rw": 19,
-   "row": 21,
-   "gf": 131,
-   "ga": 118,
-   "proj": 99.4,
-   "pace": 98.0,
-   "p_over": 0.439,
+   "rw": 20,
+   "row": 22,
+   "gf": 135,
+   "ga": 120,
+   "proj": 102.2,
+   "pace": 99.9,
+   "p_over": 0.595,
+   "src": "sim",
+   "form": "xg"
+  },
+  "BOS": {
+   "gp": 40,
+   "pts": 43,
+   "w": 21,
+   "l": 18,
+   "otl": 1,
+   "rw": 16,
+   "row": 20,
+   "gf": 133,
+   "ga": 126,
+   "proj": 87.6,
+   "pace": 90.3,
+   "p_over": 0.508,
    "src": "sim",
    "form": "xg"
   },
@@ -1188,9 +1286,9 @@
    "row": 19,
    "gf": 146,
    "ga": 149,
-   "proj": 87.8,
+   "proj": 87.9,
    "pace": 84.0,
-   "p_over": 0.124,
+   "p_over": 0.131,
    "src": "sim",
    "form": "xg"
   },
@@ -1204,41 +1302,41 @@
    "row": 15,
    "gf": 112,
    "ga": 130,
-   "proj": 88.1,
+   "proj": 88.5,
    "pace": 86.2,
-   "p_over": 0.261,
-   "src": "sim",
-   "form": "xg"
-  },
-  "SEA": {
-   "gp": 37,
-   "pts": 39,
-   "w": 16,
-   "l": 14,
-   "otl": 7,
-   "rw": 13,
-   "row": 14,
-   "gf": 125,
-   "ga": 134,
-   "proj": 84.2,
-   "pace": 88.5,
-   "p_over": 0.701,
+   "p_over": 0.287,
    "src": "sim",
    "form": "xg"
   },
   "LAK": {
-   "gp": 37,
-   "pts": 37,
-   "w": 17,
+   "gp": 38,
+   "pts": 39,
+   "w": 18,
    "l": 17,
    "otl": 3,
-   "rw": 12,
-   "row": 15,
-   "gf": 117,
-   "ga": 119,
-   "proj": 90.5,
-   "pace": 84.0,
-   "p_over": 0.245,
+   "rw": 13,
+   "row": 16,
+   "gf": 120,
+   "ga": 121,
+   "proj": 91.5,
+   "pace": 86.2,
+   "p_over": 0.28,
+   "src": "sim",
+   "form": "xg"
+  },
+  "SEA": {
+   "gp": 38,
+   "pts": 39,
+   "w": 16,
+   "l": 15,
+   "otl": 7,
+   "rw": 13,
+   "row": 14,
+   "gf": 126,
+   "ga": 137,
+   "proj": 81.9,
+   "pace": 86.2,
+   "p_over": 0.575,
    "src": "sim",
    "form": "xg"
   },
@@ -1252,9 +1350,9 @@
    "row": 14,
    "gf": 110,
    "ga": 129,
-   "proj": 82.1,
+   "proj": 81.7,
    "pace": 75.8,
-   "p_over": 0.06,
+   "p_over": 0.054,
    "src": "sim",
    "form": "xg"
   },
@@ -1268,9 +1366,9 @@
    "row": 16,
    "gf": 101,
    "ga": 140,
-   "proj": 75.3,
+   "proj": 75.4,
    "pace": 75.6,
-   "p_over": 0.376,
+   "p_over": 0.377,
    "src": "sim",
    "form": "xg"
   },
@@ -1284,9 +1382,9 @@
    "row": 13,
    "gf": 112,
    "ga": 125,
-   "proj": 78.4,
+   "proj": 78.6,
    "pace": 73.5,
-   "p_over": 0.095,
+   "p_over": 0.099,
    "src": "sim",
    "form": "xg"
   },
@@ -1300,25 +1398,25 @@
    "row": 12,
    "gf": 121,
    "ga": 142,
-   "proj": 77.3,
+   "proj": 77.0,
    "pace": 71.1,
-   "p_over": 0.029,
+   "p_over": 0.025,
    "src": "sim",
    "form": "xg"
   },
   "TOR": {
-   "gp": 41,
+   "gp": 42,
    "pts": 33,
    "w": 13,
-   "l": 21,
+   "l": 22,
    "otl": 7,
    "rw": 11,
    "row": 13,
-   "gf": 115,
-   "ga": 138,
-   "proj": 74.1,
-   "pace": 67.6,
-   "p_over": 0.001,
+   "gf": 117,
+   "ga": 141,
+   "proj": 71.6,
+   "pace": 66.0,
+   "p_over": 0.0,
    "src": "sim",
    "form": "xg"
   },
@@ -1334,22 +1432,22 @@
    "ga": 144,
    "proj": 68.8,
    "pace": 66.3,
-   "p_over": 0.069,
+   "p_over": 0.066,
    "src": "sim",
    "form": "xg"
   },
   "VAN": {
-   "gp": 41,
-   "pts": 18,
-   "w": 8,
+   "gp": 42,
+   "pts": 20,
+   "w": 9,
    "l": 31,
    "otl": 2,
-   "rw": 5,
-   "row": 7,
-   "gf": 105,
-   "ga": 170,
-   "proj": 48.8,
-   "pace": 36.9,
+   "rw": 6,
+   "row": 8,
+   "gf": 108,
+   "ga": 171,
+   "proj": 50.5,
+   "pace": 40.0,
    "p_over": 0.0,
    "src": "sim",
    "form": "xg"
